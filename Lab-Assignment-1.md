@@ -20,6 +20,10 @@ Put the document with the pseudo code of question (1) under documentation direct
 
       - Analytics graph:
 
-![Analytics graph](http://i67.tinypic.com/2a99rb5.jpg)
+- 1 ![Analytics graph-1](http://i67.tinypic.com/1zr029e.jpg)
+
+- 2 ![Analytics graph-2](http://i64.tinypic.com/11qqnhj.jpg)
+
+- 3 ![Analytics graph](http://i67.tinypic.com/2a99rb5.jpg)
 
 Ahmed.
