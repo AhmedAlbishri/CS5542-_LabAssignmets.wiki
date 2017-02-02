@@ -27,3 +27,7 @@ Take first 3 values in third RDD & convert into list.<br>
 - _**Action #3**_
 Save third RDD in TextFile "output"<br>
 `distvalues.saveAsTextFile("output")`
+
+***
+_**MapReduce paradigm**_
+![MapReduce paradigm ](http://i63.tinypic.com/2rpd8aa.jpg)
