@@ -18,9 +18,9 @@ Let's see a sample of the dataset:
 
 Image classification is playing an important role in "Artificial intelligence" and many other fields, with it's important image classification can help in a numerous real-life applications. The dataset I have created is just a simple example to create model using Naive Bayes, where this model can identify the accuracy of an image with the given label. This model will help in identifying between different transportation modes "airplanes","trains","motorbikes" as it sound simple we can apply our problem to a various real-life applications. 
 
-- Now Let's see how "Naive Bayes" is doing with our image classification problem.
+* Now Let's see how "Naive Bayes" is doing with our image classification problem.
 
-    - Predicting Motorbike as Airplane!
+    - Predicting Motorbike as Airplane
 
 ![](https://cdn.pbrd.co/images/BvNa2KLnV.png)
 
