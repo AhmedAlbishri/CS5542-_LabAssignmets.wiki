@@ -22,7 +22,8 @@ Image classification is playing an important role in "Artificial intelligence" a
 
     - Predicting Motorbike as Airplane!
 
-![](https://cdn.pbrd.co/images/BvNa2KLnV.png) 
+![](https://cdn.pbrd.co/images/BvNa2KLnV.png)
+
     - Predicting Train as Airplane
 
 ![](https://cdn.pbrd.co/images/BvOKINAnd.png)
