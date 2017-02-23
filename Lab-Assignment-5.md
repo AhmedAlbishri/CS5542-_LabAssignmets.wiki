@@ -58,3 +58,26 @@ For the same problem and dataset I have, I'm using what I've learned from Lab-5 
 - `'Fourth Prediction airplane as motorbike'`
 
 ![](https://github.com/AhmedAlbishri/CS5542-_LabAssignmets/blob/master/Lab%20Assignment%205/Client%20app%20-%20Spark%20API/Documentaion/SparkWebAPI-5A.PNG?raw=true)
+
+***
+###      - Part-3 Creating Google Conversation API app for video summary.
+***
+
+For this app I've created all the required accounts in api.ai & heroku.com. After deploying the webhook with heroku and creating Intents and Entities at api.ai the app is able to respond with the video summary.
+
+- `Creating a heroku app and deploying the webhook`
+
+
+![](https://cdn.pbrd.co/images/BGvmJFQnS.png)
+
+- ` JSON response from webhook`
+
+![](https://cdn.pbrd.co/images/BGvxUmDrO.png)
+
+- `Web Simulator`
+
+![](https://cdn.pbrd.co/images/BGweSWUU2.png)
+
+- `api.ai test`
+
+![](https://cdn.pbrd.co/images/BGwqtRGAs.png)
