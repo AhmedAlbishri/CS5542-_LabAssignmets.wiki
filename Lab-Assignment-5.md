@@ -32,4 +32,29 @@ Image classification is playing an important role in "Artificial intelligence" a
 
 ![](https://cdn.pbrd.co/images/BvQyASYlk.png)
 
-###  It's clear that Naive Bayes performed -less- than Decision trees from Previous lab.
+`It's clear that Naive Bayes performed -less- than Decision trees from Previous lab.`
+
+***
+###      - Part-2 Creating Client application using Spark API.
+***
+For the same problem and dataset I have, I'm using what I've learned from Lab-5 tutorial to let Client use the test images and a web-page application.
+
+- `'Index page where client can see all images.'`
+
+![](https://github.com/AhmedAlbishri/CS5542-_LabAssignmets/blob/master/Lab%20Assignment%205/Client%20app%20-%20Spark%20API/Documentaion/SparkWebAPI-2A.PNG?raw=true)
+
+- `'First Prediction motorbike as motorbike'`
+
+![](https://github.com/AhmedAlbishri/CS5542-_LabAssignmets/blob/master/Lab%20Assignment%205/Client%20app%20-%20Spark%20API/Documentaion/SparkWebAPI-1A.PNG?raw=true)
+
+- `'Second Prediction train as train'`
+
+![](https://github.com/AhmedAlbishri/CS5542-_LabAssignmets/blob/master/Lab%20Assignment%205/Client%20app%20-%20Spark%20API/Documentaion/SparkWebAPI-3A.PNG?raw=true)
+
+- `'Third Prediction airplane as airplane'`
+
+![](https://github.com/AhmedAlbishri/CS5542-_LabAssignmets/blob/master/Lab%20Assignment%205/Client%20app%20-%20Spark%20API/Documentaion/SparkWebAPI-4A.PNG?raw=true)
+
+- `'Fourth Prediction airplane as motorbike'`
+
+![](https://github.com/AhmedAlbishri/CS5542-_LabAssignmets/blob/master/Lab%20Assignment%205/Client%20app%20-%20Spark%20API/Documentaion/SparkWebAPI-5A.PNG?raw=true)
