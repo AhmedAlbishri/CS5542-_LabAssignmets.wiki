@@ -32,4 +32,10 @@ Android App running On Actual device:
 
 ![](https://github.com/AhmedAlbishri/CS5542-_LabAssignmets/blob/master/Lab%20Assignment%206/Spark%20Android%20API/Documentation/App.jpeg?raw=true)
 
+-- Last Part Android Application for Clarifai API:
 
+![](https://cdn.pbrd.co/images/EtSPB4acn.jpg)
+
+Clarifai API response:
+
+![](https://cdn.pbrd.co/images/EtTGc9aID.jpg)
