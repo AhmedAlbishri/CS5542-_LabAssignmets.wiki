@@ -1,0 +1,19 @@
+Lab assignment-7
+
+In this lab it's required to implement a linear regression model for a dataset using Tensorflow.
+
+The used dataset is about housing values in suburbs of Boston.
+
+The dataset been loaded with "sklearn" library as "boston" dataset, the dataset contains 506 sample and Dimension of this dataset is 13.
+
+The dataset is devied into two-parts as:
+
+Training(0.80) & Testing(0.20)
+
+By training the model on training data we can use the linear regression for the testing part. 
+
+`y_ = tf.matmul(X, W)
+cost = tf.reduce_mean(tf.square(y_ - Y))
+training_step = tf.train.GradientDescentOptimizer(learning_rate).minimize(cost)`
+
+Below pictures show result for running this model on the dataset
