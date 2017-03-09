@@ -16,4 +16,16 @@ By training the model on training data we can use the linear regression for the 
 cost = tf.reduce_mean(tf.square(y_ - Y))
 training_step = tf.train.GradientDescentOptimizer(learning_rate).minimize(cost)`
 
-Below pictures show result for running this model on the dataset
+Below pictures show result for running this model on the dataset:
+
+- Training cost plot:
+
+![](https://github.com/AhmedAlbishri/CS5542-_LabAssignmets/blob/master/Lab%20Assignment%207/Documentation/Training%20Cost%20Plot.PNG?raw=true)
+
+- Linear Regression Plot:
+
+![](https://github.com/AhmedAlbishri/CS5542-_LabAssignmets/blob/master/Lab%20Assignment%207/Documentation/Linear%20regression%20plot.PNG?raw=true)
+
+- Console results:
+
+![](https://github.com/AhmedAlbishri/CS5542-_LabAssignmets/blob/master/Lab%20Assignment%207/Documentation/Console%20results.PNG?raw=true)
