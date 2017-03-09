@@ -4,7 +4,12 @@ In this lab it's required to implement a linear regression model for a dataset u
 
 The used dataset is about housing values in suburbs of Boston.
 
-The dataset been loaded with "sklearn" library as "boston" dataset, the dataset contains 506 sample and Dimension of this dataset is 13.
+The dataset been loaded with "sklearn" library as "boston" dataset, the dataset contains:
+
+* sample total 506.
+* Dimensionality 13.
+* Features real, positive.
+* Targets real 5. -50.
 
 The dataset is devied into two-parts as:
 
