@@ -26,3 +26,10 @@ Testing the App:
 
 2- Web-based Application for Visual Question Answering:
 
+- Train Prediction:
+
+![](https://github.com/AhmedAlbishri/CS5542-_LabAssignmets/blob/master/Lab%20Assignment%2010/Tensorflow%20CNN%20web/Document/Train%20Predection.PNG?raw=true) 
+
+- Motorbike Prediction:
+
+ ![](https://github.com/AhmedAlbishri/CS5542-_LabAssignmets/blob/master/Lab%20Assignment%2010/Tensorflow%20CNN%20web/Document/Motorbike-Predection.PNG?raw=true)
